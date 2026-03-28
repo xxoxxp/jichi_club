@@ -1,0 +1,35 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    type: com.alibaba.druid.pool.DruidDataSource
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: admin
+    url: jdbc:mysql://192.168.222.130:3306/jichi_club?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf8
+    password: dZVFFt1JJezpLaZ9K60y8bXATn+26HPPeUOiBXe4YPaYFWwiD4kpt5lLDtVE5auaKSxN4tu6nFAaBbKneC1gDg==
+    druid:
+      connection-properties: config.decrypt=true;config.decrypt.key=${publicKey}
+      max-active: 100
+      initial-size: 20
+      max-wait: 60000
+      min-idle: 20
+      stat-view-servlet:
+        enabled: true
+        url-pattern: /druid/*
+        login-username: admin
+        login-password: 123456
+      filter:
+        config:
+          enabled: true
+        stat:
+          enabled: true
+          log-slow-sql: true
+          slow-sql-millis: 3000
+        wall:
+          enabled: true
+
+
+publicKey: MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBAIArfPFfu0HTORWnmUVFx8j98UCoPqXBV1gC/6Xztu8ceYr8wbwG2Iua9e8bEV2X6Z0u8UE4Dfbq5gZEXPWF1mECAwEAAQ==
+logging:
+  config: classpath:log4j.xml

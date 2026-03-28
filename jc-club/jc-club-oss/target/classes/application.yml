@@ -1,0 +1,10 @@
+server:
+  port: 4000
+
+minio:
+  url: http://192.168.222.130:9000
+  accessKey: minioroot
+  secretKey: minioroot
+
+
+

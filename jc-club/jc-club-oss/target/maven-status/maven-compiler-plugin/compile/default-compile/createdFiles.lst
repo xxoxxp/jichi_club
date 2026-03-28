@@ -1,0 +1,10 @@
+com\jichi\oss\entity\FileInfo.class
+com\jichi\oss\controller\FileController.class
+com\jichi\oss\adaptor\MinioStorageAdaptor.class
+com\jichi\oss\config\MinioConfig.class
+com\jichi\oss\adaptor\AliyunStorageAdaptor.class
+com\jichi\oss\util\MinioUtil.class
+com\jichi\oss\OssStarter.class
+com\jichi\oss\service\FileService.class
+com\jichi\oss\adaptor\StorageAdaptor.class
+com\jichi\oss\config\StorageConfig.class
